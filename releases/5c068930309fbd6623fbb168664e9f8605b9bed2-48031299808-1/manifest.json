@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1",
+  "app": "cv-anonymiser",
+  "global": "__sveltekit_hsxdi3",
+  "start": "_app/immutable/entry/start.Cx2uv9iC.js",
+  "appEntry": "_app/immutable/entry/app.B4eTwQBy.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/entry/start.Cx2uv9iC.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/chunks/bo_SGc5N.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/chunks/CLxJDVLH.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/chunks/DGXNkNXo.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/entry/app.B4eTwQBy.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/chunks/CSk2yC3r.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/chunks/wLp_IFGU.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/chunks/Dc12ZpmG.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/chunks/CGJOkA2v.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/5c068930309fbd6623fbb168664e9f8605b9bed2-48031299808-1/_app/immutable/nodes/0.V_8D2NMx.js"
+  ],
+  "social": {
+    "title": "Cv Anonymiser",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
