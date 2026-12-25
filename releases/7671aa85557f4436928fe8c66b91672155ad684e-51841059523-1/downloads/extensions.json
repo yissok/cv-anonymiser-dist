@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "id": "cv-google-connection",
+      "name": "CV Google Connection",
+      "version": "0.1.0",
+      "file": "cv-google-connection.zip",
+      "sha256": "d3039d269dc0425bf3fbb5f9a97ba87617d8e417eb627ae92037f3da2403a1fd",
+      "bytes": 6184
+    },
+    {
+      "id": "cv-job-assistant",
+      "name": "CV Job Assistant (Beta)",
+      "version": "0.1.0",
+      "file": "cv-job-assistant.zip",
+      "sha256": "2276b9fd45514e569610d663eaa7cebeb6a8c2577a75269ca125b9d5b23fa9c2",
+      "bytes": 11753
+    },
+    {
+      "id": "chatgpt-browser-bridge-firefox",
+      "name": "ChatGPT Browser Bridge",
+      "version": "0.1.5",
+      "file": "chatgpt-browser-bridge-firefox.zip",
+      "sha256": "6b1d087d808688281df9e5d8c674eeaa5650799648a010ced9e3a99c5831c026",
+      "bytes": 31036,
+      "repository": "https://github.com/yissok/chatgpt-browser-bridge",
+      "revision": "e76ab458c5647e49fc563a574b3810a5ee32a326"
+    },
+    {
+      "id": "chatgpt-browser-bridge",
+      "name": "ChatGPT Browser Bridge",
+      "version": "0.1.5",
+      "file": "chatgpt-browser-bridge.zip",
+      "sha256": "98d35ca4378123ffa06406a3e23e38e6f5e22aba7f8227c71ad6db869db49d22",
+      "bytes": 31266,
+      "repository": "https://github.com/yissok/chatgpt-browser-bridge",
+      "revision": "e76ab458c5647e49fc563a574b3810a5ee32a326"
+    }
+  ]
+}
