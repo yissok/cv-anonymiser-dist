@@ -20,22 +20,22 @@
     {
       "id": "chatgpt-browser-bridge-firefox",
       "name": "ChatGPT Browser Bridge",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "file": "chatgpt-browser-bridge-firefox.zip",
-      "sha256": "6b1d087d808688281df9e5d8c674eeaa5650799648a010ced9e3a99c5831c026",
-      "bytes": 31036,
+      "sha256": "012aff9f4925aa901b4a35b2998c1cc819c7126bed36bff1f7489edb6e124d20",
+      "bytes": 31742,
       "repository": "https://github.com/yissok/chatgpt-browser-bridge",
-      "revision": "e76ab458c5647e49fc563a574b3810a5ee32a326"
+      "revision": "b585d49df7b68f1fac8c333c75a6df15351a9963"
     },
     {
       "id": "chatgpt-browser-bridge",
       "name": "ChatGPT Browser Bridge",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "file": "chatgpt-browser-bridge.zip",
-      "sha256": "98d35ca4378123ffa06406a3e23e38e6f5e22aba7f8227c71ad6db869db49d22",
-      "bytes": 31266,
+      "sha256": "084fc947a4c12c225c39d1b3c4cb4eac0ae3192f274d4410f1cec0f8d2a983b8",
+      "bytes": 31972,
       "repository": "https://github.com/yissok/chatgpt-browser-bridge",
-      "revision": "e76ab458c5647e49fc563a574b3810a5ee32a326"
+      "revision": "b585d49df7b68f1fac8c333c75a6df15351a9963"
     }
   ]
 }
