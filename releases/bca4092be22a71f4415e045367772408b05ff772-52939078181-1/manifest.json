@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1",
+  "app": "cv-anonymiser",
+  "global": "__sveltekit_1waf9mc",
+  "start": "_app/immutable/entry/start.DoGSysPA.js",
+  "appEntry": "_app/immutable/entry/app.Cj4BViTV.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/entry/start.DoGSysPA.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/chunks/bo_SGc5N.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/chunks/CLxJDVLH.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/chunks/CI5d3bjJ.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/entry/app.Cj4BViTV.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/chunks/CSk2yC3r.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/chunks/wLp_IFGU.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/chunks/Dc12ZpmG.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/chunks/CGJOkA2v.js",
+    "https://yissok.github.io/cv-anonymiser-dist/releases/bca4092be22a71f4415e045367772408b05ff772-52939078181-1/_app/immutable/nodes/0.V_8D2NMx.js"
+  ],
+  "social": {
+    "title": "Cv Anonymiser",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
